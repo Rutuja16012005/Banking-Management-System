@@ -4,7 +4,7 @@ con=psycopg2.connect(
     host="localhost",
     database="bank_db",
     user="postgres",
-    password="atharva26",
+    password="your_password",
     port="5432"
 )
 
